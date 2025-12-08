@@ -1,7 +1,7 @@
 abstract class AppStrings {
   //! On Boarding Strings
   static const String onBoardingTitle1 =
-      "Explore The history with Dalel in a smart way";
+      "Explore The history with Dalel in a smart";
   static const String onBoardingBody1 =
       "Using our app’s history libraries you can find many historical periods ";
 
@@ -10,7 +10,7 @@ abstract class AppStrings {
       "A big variety of ancient places from all over the world";
 
   static const String onBoardingTitle3 =
-      "Using modern AI technology for better user experience";
+      "Using modern AI technology for";
   static const String onBoardingBody3 =
       "AI provide recommendations and helps you to continue the search journey";
 

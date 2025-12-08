@@ -36,7 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   go_router: ^17.0.0
   smooth_page_indicator:
-  shared_preferences:
+
 
 
 dev_dependencies:
@@ -81,17 +81,17 @@ flutter:
   fonts:
     - family: Pacifico
       fonts:
-        - asset: assets/fonts/Pacifico-Regular.ttf
+        - asset: assetes/fonts/Pacifico-Regular.ttf
     - family: Poppins
       fonts:
-        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assetes/fonts/Poppins-Regular.ttf
     - family: Saira
       fonts:
-        - asset: assets/fonts/Saira_Condensed-Regular.ttf
+        - asset: assetes/fonts/Saira_Condensed-Regular.ttf
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/custom-fonts/#from-packages
 flutter_assets:
-  assets_path: assets/images/
+  assets_path: assetes/images/
   output_path: lib/core/utils/
   filename: app_assets.dart
   field_prefix: null

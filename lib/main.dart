@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 
 import 'core/routes/router_app.dart';
 
-void main() async {
+void main() {
   runApp(const Dalel());
 }
 

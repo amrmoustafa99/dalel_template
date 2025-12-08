@@ -22,7 +22,7 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
     return Scaffold(
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16),
-        child: Column(
+        child: ListView(
           children: [
             SizedBox(height: 40),
             Align(
@@ -35,7 +35,8 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
                 ),
               ),
             ),
-            Expanded(
+            SizedBox(
+              height:550 ,
               child: PageView.builder(
                 onPageChanged: (index) {
                   setState(() {
